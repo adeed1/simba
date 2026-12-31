@@ -1,0 +1,11 @@
+PySide6
+numpy
+piper-tts
+faster-whisper
+send2trash
+sherpa-onnx
+sentencepiece
+openwakeword
+pywinauto
+livekit
+webrtcvad-wheels

@@ -1,0 +1,4 @@
+{
+  "start work": ["open outlook", "open teams", "open documents"],
+  "end of day": ["close teams", "lock"]
+}
